@@ -1,4 +1,4 @@
-# Russian anime dub studio logos
+# Anime Dub Studio Logos
 
 A collection of 100 × 100 PNG logos and profile avatars for Russian-language anime dubbing studios, voice actors, and subtitle teams. The collection includes subtitle variants and logos for joint credits.
 

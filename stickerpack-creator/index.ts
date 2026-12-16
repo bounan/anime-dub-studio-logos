@@ -30,7 +30,7 @@ const recreateStickerPack = async () => {
     console.log(deleteResult);
 
     const newStickers = stickers.map((sticker) => ({
-        sticker: `https://github.com/Bounan/russian-anime-dub-studio-logos/blob/main/100x100/${sticker.filename}?raw=true`,
+        sticker: `https://github.com/bounan/anime-dub-studio-logos/blob/main/100x100/${sticker.filename}?raw=true`,
         format: 'static',
         emoji_list: ['🈲'], // Just a rare emoji
         keywords: [
@@ -43,7 +43,7 @@ const recreateStickerPack = async () => {
     console.log(existingStickerSet2);
 
     newStickers.push({
-        sticker: `https://github.com/Bounan/russian-anime-dub-studio-logos/blob/main/100x100/!Subs.png?raw=true`,
+        sticker: `https://github.com/bounan/anime-dub-studio-logos/blob/main/100x100/!Subs.png?raw=true`,
         format: 'static',
         emoji_list: ['🈲'], // Just a rare emoji
         keywords: [
