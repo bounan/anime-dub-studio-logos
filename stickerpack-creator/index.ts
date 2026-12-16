@@ -6,7 +6,7 @@ import {
     getStickerSet,
     client_setClientToken,
 } from 'telegram-bot-api-lightweight-client';
-import stickers from './list.json';
+import stickers from '../list.json';
 
 const user_id = 0; // ::'s id
 const bot_token = ''; // @bounan_stickerset_publisher_bot's token

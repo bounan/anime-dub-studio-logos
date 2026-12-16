@@ -1,0 +1,10 @@
+# Editor and OS metadata
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local development files
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
