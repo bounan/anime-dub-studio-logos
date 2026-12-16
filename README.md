@@ -10,7 +10,6 @@ A collection of 100 × 100 PNG logos and profile avatars for Russian-language an
 ## Use the collection
 
 - Browse [the PNG files](100x100/) or use [`list.json`](list.json) to look up a logo by credited name.
-- PNGs are stored with Git LFS. After cloning, run `git lfs pull` if your checkout contains LFS pointer files.
 - Read the index as **UTF-8 without a BOM**, with LF line endings. Use `filepath` relative to the repository root and preserve spaces, punctuation, and non-Latin characters.
 
 ```python
